@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Shadow Effect / Outer Glow -->
+    <path
+        android:fillColor="#15006A60"
+        android:pathData="M 54,21 C 71,21 81,28 83,31 C 83,62 68,80 54,90 C 40,80 25,62 25,31 C 27,28 37,21 54,21 Z" />
+
+    <!-- Outer Shield Border -->
+    <path
+        android:fillColor="#80D8C8"
+        android:pathData="M 54,24 C 69,24 78,30 80,33 C 80,61 67,77 54,86 C 41,77 28,61 28,33 C 30,30 39,24 54,24 Z" />
+
+    <!-- Inner Shield Cavity (Mask to background-aligned shade) -->
+    <path
+        android:fillColor="#0F1413"
+        android:pathData="M 54,30 C 65,30 72,35 74,37 C 74,58 64,71 54,78 C 44,71 34,58 34,37 C 36,35 43,30 54,30 Z" />
+
+    <!-- Medical Cross (Horizontal) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 43,51 h 22 v 6 h -22 z" />
+        
+    <!-- Medical Cross (Vertical) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 51,43 h 6 v 22 h -6 z" />
+
+    <!-- Gemini Clinical Sparkle Star -->
+    <path
+        android:fillColor="#80D8C8"
+        android:pathData="M 54,49 Q 54,54 59,54 Q 54,54 54,59 Q 54,54 49,54 Q 54,54 54,49 Z" />
+
+</vector>

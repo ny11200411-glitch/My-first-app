@@ -1,0 +1,6 @@
+{
+  "name": "Health hamper",
+  "description": "Predict clinical diagnostic suggestions and conditions based on age, gender, and symptoms using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
